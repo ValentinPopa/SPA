@@ -1,0 +1,49 @@
+<div class="oj-hybrid-padding">
+  <h1>Parerea ta conteaza,asa ca lasa review-ul tau aici</h1>
+  
+  <div id="tableDemo">
+    <oj-messages messages="[[messageArray]]"></oj-messages>
+    
+    <div class="oj-flex oj-sm-flex-direction-row oj-sm-justify-content-center oj-sm-padding-4x-vertical">
+      <!-- Tabelul de review-uri în stânga -->
+      <div id="tableContainer" class="oj-flex-item oj-sm-padding-4x-vertical oj-sm-padding-2x-horizontal">
+        <oj-table id="table" aria-label="Review Table" accessibility.row-header="Id"
+          class="demo-table-container oj-helper-text-align-center" data="[[dataprovider]]" columns='[
+            {"headerText": "Id", "field": "id_review", "id": "IdInput"},
+            {"headerText": "Review", "field": "review", "id": "ReviewInput"},
+            {"headerText": "Stelute", "field": "nr_stelute", "id": "NrSteluteInput"}
+          ]' selection-mode.row="single" first-selected-row="{{firstSelected}}"
+          on-first-selected-row-changed="[[firstSelectedRowChangedListener]]"></oj-table>
+      </div>
+      
+      <!-- Diagrama în dreapta -->
+      <div class="oj-flex-item oj-sm-padding-4x-vertical oj-sm-padding-2x-horizontal">
+        <h2>Un mod mai simplu de a observa părerile voastre</h2>
+        <oj-chart id="pieChart" type="pie" data="[[dataChartProvider]]" animation-on-display="auto" animation-on-data-change="auto" hover-behavior="dim">
+          <template slot="itemTemplate" data-oj-as="item">
+            <oj-chart-item value="[[item.data.id_review]]" group-id="[[ [item.data.id_review] ]]" series-id="[[item.data.nr_stelute]]"></oj-chart-item>
+          </template>
+        </oj-chart>
+      </div>
+    </div>
+    
+    <!-- Formularul de introducere pe o linie -->
+    <div class="oj-flex oj-sm-flex-direction-row oj-sm-justify-content-center oj-sm-padding-4x-vertical">
+      <oj-input-number id="IdInput" max="2000" min="0" label-hint="Id" value="{{inputId}}" converter="[[converter]]" class="oj-sm-margin-2x"></oj-input-number>
+      <oj-input-text id="ReviewInput" label-hint="Review" value="{{inputReview}}" class="oj-flex-item oj-sm-width-50 oj-sm-margin-2x"></oj-input-text>
+      <oj-input-number id="NrSteluteInput" label-hint="Stelute" max="5" min="0" value="{{inputNrStelute}}" converter="[[converter]]" class="oj-sm-margin-2x"></oj-input-number>
+    </div>
+    
+    <!-- Butoanele sub câmpurile de input -->
+    <div class="oj-flex oj-sm-justify-content-center">
+      <oj-toolbar chroming="outlined">
+        <oj-button id="addbutton" on-oj-action="[[addRow]]" disabled="[[disableCreate]]">Create</oj-button>
+        <oj-button id="updateButton" on-oj-action="[[updateRow]]" disabled="[[disableRemoveUpdate]]">Update</oj-button>
+        <oj-button id="removeButton" on-oj-action="[[removeRow]]" disabled="[[disableRemoveUpdate]]">Remove</oj-button>
+        <oj-button id="removeAllButton" on-oj-action="[[removeAllRow]]" disabled="[[isEmptyTable]]">Remove All</oj-button>
+        <oj-button id="resetButton" on-oj-action="[[resetRows]]" disabled="[[disableSubmit]]">Reset Changes</oj-button>
+        <oj-button id="submitButton" on-oj-action="[[submitRows]]" disabled="[[disableSubmit]]">Submit Changes</oj-button>
+      </oj-toolbar>
+    </div>
+  </div>
+</div>

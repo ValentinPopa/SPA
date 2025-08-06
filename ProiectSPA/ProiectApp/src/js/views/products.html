@@ -1,0 +1,48 @@
+<!--
+ Copyright (c) 2014, 2024, Oracle and/or its affiliates.
+ Licensed under The Universal Permissive License (UPL), Version 1.0
+ as shown at https://oss.oracle.com/licenses/upl/
+ -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Document</title>
+ </head>
+ <body>
+  
+ </body>
+ </html>
+<div class="oj-hybrid-padding">
+  <h1>Products Content Area</h1>
+  <div>
+    To change the content of this section, you will make edits to the incidents.html file located in the /js/views
+    folder.
+  </div>
+</div>
+<div id="sampleDemo" class="demo-padding demo-container">
+  <div id="componentDemoContent" style="width: 1px; min-width: 100%;">
+            
+    <div id = "cardviewContainer">
+      <oj-c-card-view
+        id="cardview"
+        aria-label="basic cardview"
+        data=[[dataProvider]]>
+        <template data-oj-as="item" slot="itemTemplate">
+          <div class="oj-panel">
+            <demo-profile-card-layout
+              name="[[item.data.name]]"
+              work-title="[[item.data.title]]"
+              initials="[[item.data.initials]]"
+              image="[[item.data.image]]"></demo-profile-card-layout>
+          </div>
+        </template>
+      </oj-c-card-view>
+    </div>
+    
+    
+    
+  </div>
+</div>

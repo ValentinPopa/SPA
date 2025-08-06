@@ -1,0 +1,13 @@
+[
+    { "id_review": 1, "nr_stelute": 5, "review": "Produsele sunt de o calitate excelentă! Materialele sunt fine și se simt durabile, iar designul este modern și elegant." },
+    { "id_review": 2, "nr_stelute": 4, "review": "Rochiile sunt frumoase și bine croite, dar am observat că unele materiale sunt mai subțiri decât mă așteptam." },
+    { "id_review": 3, "nr_stelute": 4, "review": "Produsele au un design deosebit și materialele sunt de bună calitate. Totuși, m-ar fi ajutat mai multe opțiuni de mărimi." },
+    { "id_review": 4, "nr_stelute": 5, "review": "Sunt foarte mulțumită de calitatea produselor! Materialele sunt moi, confortabile și se simt premium." },
+    { "id_review": 5, "nr_stelute": 3, "review": "Calitatea este bună, dar materialele nu sunt atât de durabile pe cât mi-aș fi dorit. Totuși, produsele arată bine." },
+    { "id_review": 6, "nr_stelute": 4, "review": "Produsele sunt foarte bine realizate, dar am avut impresia că unele rochii nu sunt la fel de bine finisate pe cât mi-aș fi dorit." },
+    { "id_review": 7, "nr_stelute": 4, "review": "În general, calitatea este foarte bună, dar am găsit unele produse care au un material mai rigid. Designul este însă deosebit." },
+    { "id_review": 8, "nr_stelute": 3, "review": "Rochiile sunt drăguțe, dar materialele nu sunt la nivelul celor de la alte branduri. Ar putea îmbunătăți unele finisaje." },
+    { "id_review": 9, "nr_stelute": 5, "review": "Sunt extrem de mulțumită de calitatea produselor! Materialele sunt excelente și fiecare detaliu este lucrat cu mare atenție." },
+    { "id_review": 10, "nr_stelute": 4, "review": "Produsele sunt de calitate, dar unele rochii au un material mai subțire decât mă așteptam. Designul este totuși minunat." }
+  ]
+  
